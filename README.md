@@ -1,0 +1,2 @@
+- The top beverages and food cannot be determined with just receipt item data, unless additional information is given on beverage and food indentifier. The data currently only has Menu Item Type,Menu Item Family,Menu Item Group, without any names mentioned specifically as falling under the category of beverages or food.
+- Other details which would come from reports like Transactions Analytics Report, Spend lift report and Campaign Performance Analytics etc. could not be done because they're unavailable.
