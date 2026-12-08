@@ -1,0 +1,28 @@
+Section,KPI,Value,Source,Status,Calculation/Notes
+Membership,Total Members,2465925.0,Punchh Guest Tab,Available,Manually supplied lifetime member count.
+Membership,New Member Signups,27448.0,Punchh Guest Data,Available,Distinct User ID where Loyalty Guest Signup Date falls within the reporting period.
+Membership,Monthly Active Members,195441.0,Punchh Checkin Data,Available,Distinct User ID with at least one qualifying loyalty transaction in the period.
+Membership,Active Member Rate,7.925666839015785,Punchh Checkin Data + Punchh Guest Tab,Available,Monthly Active Members / Total Members x 100.
+Membership,Repeat Members,195441.0,Punchh Checkin Data,Available,"Distinct members with at least one qualifying loyalty transaction, following the current definition. This is identical to Monthly Active Members."
+Sales,Total Transactions,,Punchh Transaction Analytics report,Pending dashboard input,"Manually entered from Punchh Transaction Analytics. Represents all transactions, not only loyalty transactions."
+Sales,Loyalty Transactions,269995.0,Punchh Checkin Data,Available,Distinct Transaction Number from qualifying loyalty checkins in the reporting period.
+Sales,% Loyalty Transactions,,Punchh Checkin Data + Punchh Transaction Analytics,Pending dashboard input,Loyalty Transactions / Total Transactions x 100.
+Sales,Total Sales,,Punchh Transaction Analytics report,Pending dashboard input,Manually entered from Punchh Transaction Analytics.
+Sales,Loyalty Sales,2543407.51,Punchh Checkin Data,Available,"Sum of Receipt amount, counting each distinct Transaction Number once."
+Sales,% Loyalty Sales,,Punchh Checkin Data + Punchh Transaction Analytics,Pending dashboard input,Loyalty Sales / Total Sales x 100.
+Sales,ADTC per Store,,Punchh Checkin Data + Punchh Location Level Liability,Pending store information,
+Customer Behavior,Average Frequency,1.3814655062141517,Punchh Checkin Data,Available,Loyalty Transactions / Monthly Active Members.
+Customer Behavior,Loyalty Average Check,9.42020226300487,Punchh Checkin Data,Available,Loyalty Sales / Loyalty Transactions.
+Offers,Offers Issued,17035870.0,Punchh Reward Data,Available,Distinct Reward ID records issued during the reporting period.
+Offers,Offers Redeemed,289184.0,Punchh Redemption Data,Available - validate success status,Distinct successful Redemption ID in the reporting period. Success is determined using the configured status field.
+Offers,Redemption Rate,1.051111566359687,Punchh Reward Data + Redemption Data,Available - validate success status,Distinct issued Reward IDs linked to successful redemptions / distinct Reward IDs issued in the reporting period x 100. This is an issued-reward cohort calculation.
+Communications,Emails Sent,,Punchh Individual Campaign Analytics,Pending dashboard input,Manually entered from Punchh Individual Campaign Analytics.
+Communications,Emails Delivered,,Punchh Individual Campaign Analytics,Pending dashboard input,Manually entered from Punchh Individual Campaign Analytics.
+Communications,Unique Email Opens,,Punchh Individual Campaign Analytics,Pending dashboard input,Manually entered from Punchh Individual Campaign Analytics.
+Communications,Unique Email Clicks,,Punchh Individual Campaign Analytics,Pending dashboard input,Manually entered from Punchh Individual Campaign Analytics.
+Communications,Email Open Rate,,Punchh Individual Campaign Analytics,Pending dashboard input,Unique Email Opens / Emails Delivered x 100.
+Communications,Email Click Rate,,Punchh Individual Campaign Analytics,Pending dashboard input,Unique Email Clicks / Emails Delivered x 100.
+Communications,Push Sent,,Punchh Individual Campaign Analytics,Pending dashboard input,Manually entered from Punchh Individual Campaign Analytics.
+Communications,Push Delivered,,Punchh Individual Campaign Analytics,Pending dashboard input,Manually entered from Punchh Individual Campaign Analytics.
+Communications,Unique Push Opens,,Punchh Individual Campaign Analytics,Pending dashboard input,Manually entered from Punchh Individual Campaign Analytics.
+Communications,Push Open Rate,,Punchh Individual Campaign Analytics,Pending dashboard input,Unique Push Opens / Push Delivered x 100.
